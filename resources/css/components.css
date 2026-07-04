@@ -1,0 +1,19 @@
+.card-modern{
+
+    background:var(--card);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+}
+
+.card-modern:hover{
+
+    transform:translateY(-6px);
+
+}

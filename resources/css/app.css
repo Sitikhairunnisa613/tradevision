@@ -1,0 +1,60 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@import './layout.css';
+@import './sidebar.css';
+@import './navbar.css';
+@import './dashboard.css';
+@import './components.css';
+@import './responsive.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --primary:#2563EB;
+    --secondary:#1D4ED8;
+    --accent:#38BDF8;
+
+    --sidebar-start:#071739;
+    --sidebar-end:#0E3A8A;
+
+    --background:#F4F7FC;
+    --card:#FFFFFF;
+
+    --text:#1E293B;
+    --text-light:#64748B;
+
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Plus Jakarta Sans',sans-serif;
+
+}
+
+body{
+
+    background:var(--background);
+    color:var(--text);
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}

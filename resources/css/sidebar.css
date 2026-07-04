@@ -1,0 +1,73 @@
+.sidebar{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:280px;
+    height:100vh;
+
+    background:linear-gradient(
+        180deg,
+        var(--sidebar-start),
+        var(--sidebar-end)
+    );
+
+    color:white;
+
+    padding:30px;
+
+    overflow:auto;
+
+}
+
+.brand{
+
+    margin-bottom:40px;
+
+}
+
+.brand h3{
+
+    font-weight:800;
+
+}
+
+.brand p{
+
+    color:#d6e4ff;
+    font-size:14px;
+
+}
+
+.menu{
+
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+
+}
+
+.menu a{
+
+    color:white;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.menu a:hover{
+
+    background:rgba(255,255,255,.15);
+
+    transform:translateX(5px);
+
+}
